@@ -2,4 +2,4 @@
 buildCommand = "npx prisma generate && npm run build"
 
 [deploy]
-startCommand = "npx prisma migrate deploy && node dist/main.js"
+startCommand = "npx prisma migrate deploy && node dist/src/main.js"
