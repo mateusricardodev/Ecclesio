@@ -1,0 +1,10 @@
+# Serviço "web" no Railway (diretório raiz: frontend).
+# VITE_API_URL e VITE_GOOGLE_CLIENT_ID precisam estar definidas no serviço
+# antes do build: o Vite grava os valores no bundle.
+[build]
+buildCommand = "npm run build"
+
+[deploy]
+# serve.json: fallback do SPA, /privacidade pré-renderizado e cache.
+startCommand = "npm start"
+healthcheckPath = "/"

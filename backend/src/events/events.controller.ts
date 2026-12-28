@@ -22,6 +22,7 @@ import { UpdateEventDto } from './dto/update-event.dto.js';
 import { CreatePaymentMethodDto } from './dto/create-payment-method.dto.js';
 import { JwtGuard } from '../auth/guards/jwt.guard.js';
 import { CurrentUser } from '../auth/decorators/current-user.decorator.js';
+import { uploadsDir } from '../common/uploads-dir.js';
 
 /**
  * Extensão salva no disco vem SEMPRE deste mapa (derivado dos magic bytes
@@ -41,7 +42,8 @@ const ALLOWED_IMAGE_TYPES = new Set(['image/jpeg', 'image/png', 'image/gif', 'im
 
 // Grava com extensão neutra e não-executável até o conteúdo ser validado.
 const uploadStorage = multer.diskStorage({
-  destination: join(process.cwd(), 'uploads'),
+  // Resolvido a cada upload, para ler UPLOADS_DIR já carregado do .env.
+  destination: (_req, _file, cb) => cb(null, uploadsDir()),
   filename: (_req, _file, cb) => {
     const unique = `${Date.now()}-${Math.round(Math.random() * 1e9)}`;
     cb(null, `${unique}.upload`);

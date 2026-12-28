@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url'
 // cru de /privacidade e não executa JavaScript — no SPA ele só via
 // <div id="root"></div> e recusava a política por "conteúdo insuficiente".
 // Aqui o texto da política é renderizado para HTML estático em
-// dist/privacidade/index.html. O nginx serve esse arquivo e, quando o bundle
+// dist/privacidade/index.html. O serve (serve.json) entrega esse arquivo e, quando o bundle
 // carrega, o React substitui o conteúdo pela página normal.
 function prerenderPrivacyPolicy(): Plugin {
   return {

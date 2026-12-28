@@ -4,14 +4,19 @@ import { ValidationPipe } from '@nestjs/common';
 import { NestExpressApplication } from '@nestjs/platform-express';
 import { AppModule } from './app.module.js';
 import { HttpExceptionFilter } from './common/filters/http-exception.filter.js';
+import { uploadsDir } from './common/uploads-dir.js';
 import { mkdirSync } from 'fs';
-import { join } from 'path';
 import helmet from 'helmet';
 
 async function bootstrap() {
-  mkdirSync(join(process.cwd(), 'uploads'), { recursive: true });
+  mkdirSync(uploadsDir(), { recursive: true });
 
   const app = await NestFactory.create<NestExpressApplication>(AppModule);
+
+  // A API roda atrás de um proxy (Railway, e na frente dele o Cloudflare).
+  // Sem isto, req.ip é o IP do proxy e o rate limit trata todo mundo como
+  // um cliente só.
+  app.set('trust proxy', 1);
 
   app.use(helmet({ crossOriginResourcePolicy: { policy: 'cross-origin' } }));
 
@@ -38,7 +43,7 @@ async function bootstrap() {
     exposedHeaders: ['Content-Disposition'],
   });
 
-  app.useStaticAssets(join(process.cwd(), 'uploads'), { prefix: '/uploads' });
+  app.useStaticAssets(uploadsDir(), { prefix: '/uploads' });
 
   app.useGlobalPipes(
     new ValidationPipe({ whitelist: true, forbidNonWhitelisted: true }),

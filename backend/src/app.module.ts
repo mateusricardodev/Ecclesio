@@ -13,6 +13,7 @@ import { PublicModule } from './public/public.module.js';
 import { FeedbackModule } from './feedback/feedback.module.js';
 import { WalletModule } from './wallet/wallet.module.js';
 import { VolunteersModule } from './volunteers/volunteers.module.js';
+import { HealthModule } from './health/health.module.js';
 
 @Module({
   imports: [
@@ -32,6 +33,7 @@ import { VolunteersModule } from './volunteers/volunteers.module.js';
     FeedbackModule,
     WalletModule,
     VolunteersModule,
+    HealthModule,
   ],
   providers: [{ provide: APP_GUARD, useClass: ThrottlerGuard }],
 })
