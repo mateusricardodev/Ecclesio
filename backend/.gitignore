@@ -6,3 +6,6 @@ uploads
 .env
 
 /generated/prisma
+
+# Cache do compilador TypeScript
+*.tsbuildinfo
