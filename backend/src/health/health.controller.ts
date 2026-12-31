@@ -3,7 +3,7 @@ import { SkipThrottle } from '@nestjs/throttler';
 import { PrismaService } from '../prisma/prisma.service.js';
 
 /**
- * Usado pelo healthcheck do Railway (railway.toml). Responde 200 só quando o
+ * Usado pelo healthcheck do deploy. Responde 200 só quando o
  * banco responde; senão 503, para o deploy não ir ao ar sem banco.
  */
 @SkipThrottle()

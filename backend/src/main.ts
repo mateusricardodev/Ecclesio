@@ -13,7 +13,7 @@ async function bootstrap() {
 
   const app = await NestFactory.create<NestExpressApplication>(AppModule);
 
-  // A API roda atrás de um proxy (Railway, e na frente dele o Cloudflare).
+  // A API roda atrás de um proxy (e, na frente dele, o Cloudflare).
   // Sem isto, req.ip é o IP do proxy e o rate limit trata todo mundo como
   // um cliente só.
   app.set('trust proxy', 1);
