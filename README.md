@@ -88,9 +88,22 @@ The repository is a monorepo containing two independent applications:
 
 ```text
 Ecclesio/
-├── backend/       NestJS REST API, Prisma and PostgreSQL
-├── frontend/      React SPA, Vite and Tailwind CSS
-└── docs/assets/   README visuals
+├── backend/                 NestJS REST API, Prisma and PostgreSQL
+│   ├── prisma/              schema, migrations, seed and maintenance scripts
+│   ├── src/                 one folder per Nest module (auth, events, payments, ...)
+│   │   └── common/          shared helpers: platform fee, registration codes, validators
+│   └── test/                end-to-end tests
+├── frontend/                React SPA, Vite and Tailwind CSS
+│   ├── public/              static files: icons, sitemap, social image
+│   └── src/
+│       ├── pages/public/    landing, login, event page, registration, PIX, feedback
+│       ├── pages/dashboard/ organizer area: events, registrations, wallet, settings
+│       ├── pages/admin/     platform admin: payout requests
+│       ├── checkin/         check-in app for volunteers, served under /app
+│       ├── components/      shared layout and UI pieces
+│       ├── lib/             HTTP client, money, phone, SEO and ticket PDF helpers
+│       └── store/           global auth state (Zustand)
+└── docs/assets/             README visuals
 ```
 
 ### Frontend
