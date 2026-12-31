@@ -26,7 +26,7 @@ The goal is simple: event teams should spend their time with people, not searchi
 
 ## Product flow
 
-![Ecclesio event flow](docs/assets/event-flow.svg)
+![Ecclesio product flow: create the event, share the link, receive payments, check in at the door](docs/assets/event-flow.png)
 
 1. **Create the event** — define dates, location, capacity, payment methods and registration fields.
 2. **Share the link** — publish a public event page and send it to the community.
@@ -36,10 +36,10 @@ The goal is simple: event teams should spend their time with people, not searchi
 ## Product preview
 
 <p align="center">
-  <img src="frontend/public/og-image.png" alt="Ecclesio product preview" width="900">
+  <img src="docs/assets/banner.png" alt="Ecclesio: from invitation to check-in. A registration form for a youth retreat with PIX payment confirmed." width="900">
 </p>
 
-The interface uses an editorial visual language with a navy, gold and white palette, designed to keep the experience clear for organizers, participants and volunteers.
+The interface uses an editorial visual language: deep navy on a warm off-white background, Crimson Text for headlines and DM Sans for the interface, designed to keep the experience clear for organizers, participants and volunteers.
 
 ## Features
 
@@ -81,7 +81,7 @@ The interface uses an editorial visual language with a navy, gold and white pale
 
 ## Technical architecture
 
-![Ecclesio architecture](docs/assets/architecture.svg)
+![Ecclesio architecture: React + Vite frontend, NestJS REST API, PostgreSQL with Prisma, and Mercado Pago, Brevo and Google integrations](docs/assets/architecture.png)
 
 The repository is a monorepo containing two independent applications:
 
