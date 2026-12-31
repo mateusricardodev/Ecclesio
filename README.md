@@ -8,7 +8,6 @@
 
 <p>
   <a href="https://react.dev/"><img src="docs/assets/stack/react.png" alt="React 19" height="32"></a>
-  <a href="https://vite.dev/"><img src="docs/assets/stack/vite.png" alt="Vite 8" height="32"></a>
   <a href="https://tailwindcss.com/"><img src="docs/assets/stack/tailwindcss.png" alt="Tailwind CSS 4" height="32"></a>
   <a href="https://nestjs.com/"><img src="docs/assets/stack/nestjs.png" alt="NestJS 11" height="32"></a>
   <a href="https://www.typescriptlang.org/"><img src="docs/assets/stack/typescript.png" alt="TypeScript" height="32"></a>
