@@ -27,7 +27,7 @@ function prerenderPrivacyPolicy(): Plugin {
       try {
         const { renderToStaticMarkup } = await import('react-dom/server')
         const { createElement } = await import('react')
-        const { PrivacyContent } = await server.ssrLoadModule('/src/pages/PrivacyContent.tsx')
+        const { PrivacyContent } = await server.ssrLoadModule('/src/pages/public/PrivacyContent.tsx')
 
         const body = renderToStaticMarkup(
           createElement('main', { className: 'pt-16 pb-20 px-4 sm:px-6' },

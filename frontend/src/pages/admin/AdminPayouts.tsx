@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Navigate } from 'react-router-dom'
 import { Copy, Check } from 'lucide-react'
-import { DashboardLayout } from '../components/DashboardLayout'
-import { useAuthStore } from '../store/auth.store'
-import api from '../api/axios'
-import { formatBRL } from '../lib/money'
+import { DashboardLayout } from '../../components/DashboardLayout'
+import { useAuthStore } from '../../store/auth.store'
+import api from '../../lib/api'
+import { formatBRL } from '../../lib/money'
 
 interface Payout {
   id: string

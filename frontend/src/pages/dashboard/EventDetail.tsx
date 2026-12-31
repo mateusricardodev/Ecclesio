@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import { Search, Plus, Pencil, ArrowLeft, Users, CheckCircle, Circle, Download, FileDown, Mail, Star } from 'lucide-react'
-import { DashboardLayout } from '../components/DashboardLayout'
-import { PageHeader, Stat } from '../components/ui'
-import { useAuthStore } from '../store/auth.store'
-import api from '../api/axios'
-import { downloadTicketPdf } from '../lib/ticketPdf'
+import { DashboardLayout } from '../../components/DashboardLayout'
+import { PageHeader, Stat } from '../../components/ui'
+import { useAuthStore } from '../../store/auth.store'
+import api from '../../lib/api'
+import { downloadTicketPdf } from '../../lib/ticketPdf'
 
 interface Registration {
   id: string

@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
 import { useParams, useSearchParams } from 'react-router-dom'
 import { CheckCircle2 } from 'lucide-react'
-import api, { API_BASE_URL } from '../api/axios'
-import { usePageMeta } from '../lib/seo'
+import api, { API_BASE_URL } from '../../lib/api'
+import { usePageMeta } from '../../lib/seo'
 
 interface FeedbackForm {
   eventTitle: string

@@ -2,9 +2,9 @@ import { useLayoutEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { Eye, EyeOff } from 'lucide-react'
 import { GoogleOAuthProvider, GoogleLogin } from '@react-oauth/google'
-import api from '../api/axios'
-import { useAuthStore } from '../store/auth.store'
-import { usePageMeta } from '../lib/seo'
+import api from '../../lib/api'
+import { useAuthStore } from '../../store/auth.store'
+import { usePageMeta } from '../../lib/seo'
 
 type Mode = 'login' | 'register'
 

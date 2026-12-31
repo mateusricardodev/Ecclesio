@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import api from '../api/axios'
+import api from '../lib/api'
 import { useAuthStore } from '../store/auth.store'
 
 /** Garante que o usuário logado esteja no store (rehidrata via /auth/me após refresh). */

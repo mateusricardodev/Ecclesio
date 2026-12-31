@@ -3,9 +3,9 @@ import { useParams, Link } from 'react-router-dom'
 import {
   ArrowLeft, Copy, Check, Mail, Plus, Trash2, Star, MessageSquare, Users,
 } from 'lucide-react'
-import { DashboardLayout } from '../components/DashboardLayout'
-import { Toggle } from '../components/WizardShared'
-import api from '../api/axios'
+import { DashboardLayout } from '../../components/DashboardLayout'
+import { Toggle } from '../../components/WizardShared'
+import api from '../../lib/api'
 
 interface Rating {
   item: string

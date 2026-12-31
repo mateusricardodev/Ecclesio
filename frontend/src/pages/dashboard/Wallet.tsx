@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Wallet as WalletIcon, Clock, ArrowDownToLine, CheckCircle2 } from 'lucide-react'
-import { DashboardLayout } from '../components/DashboardLayout'
-import api from '../api/axios'
-import { formatBRL } from '../lib/money'
+import { DashboardLayout } from '../../components/DashboardLayout'
+import api from '../../lib/api'
+import { formatBRL } from '../../lib/money'
 
 interface Summary {
   available: number

@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import { CheckCircle, ImageIcon, Copy, ExternalLink } from 'lucide-react'
-import { EventWizardHeader } from '../components/EventWizardHeader'
-import { DashboardLayout } from '../components/DashboardLayout'
-import { WizardField, WizardCard, WizardInput, WizardTextarea, Toggle, wizardNavBtn, wizardPrimaryBtn, wizardSecondaryBtn } from '../components/WizardShared'
-import api, { API_BASE_URL } from '../api/axios'
+import { EventWizardHeader } from '../../components/EventWizardHeader'
+import { DashboardLayout } from '../../components/DashboardLayout'
+import { WizardField, WizardCard, WizardInput, WizardTextarea, Toggle, wizardNavBtn, wizardPrimaryBtn, wizardSecondaryBtn } from '../../components/WizardShared'
+import api, { API_BASE_URL } from '../../lib/api'
 
 export function EventSetupPage() {
   const { id }   = useParams<{ id: string }>()

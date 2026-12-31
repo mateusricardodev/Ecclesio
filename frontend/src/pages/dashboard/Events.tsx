@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Calendar, Plus, MapPin, Users, Pencil, Trash2, ScanLine } from 'lucide-react'
-import { DashboardLayout } from '../components/DashboardLayout'
-import api from '../api/axios'
+import { DashboardLayout } from '../../components/DashboardLayout'
+import api from '../../lib/api'
 
 interface EventItem {
   id: string

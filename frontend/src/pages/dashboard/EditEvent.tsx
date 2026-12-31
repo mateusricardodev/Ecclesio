@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
-import { EventWizardHeader } from '../components/EventWizardHeader'
-import { DashboardLayout } from '../components/DashboardLayout'
-import { WizardField, WizardCard, WizardInput, WizardSelect, wizardNavBtn, wizardPrimaryBtn, wizardSecondaryBtn } from '../components/WizardShared'
-import api from '../api/axios'
-import { formatPhone, isCompletePhone } from '../lib/phone'
+import { EventWizardHeader } from '../../components/EventWizardHeader'
+import { DashboardLayout } from '../../components/DashboardLayout'
+import { WizardField, WizardCard, WizardInput, WizardSelect, wizardNavBtn, wizardPrimaryBtn, wizardSecondaryBtn } from '../../components/WizardShared'
+import api from '../../lib/api'
+import { formatPhone, isCompletePhone } from '../../lib/phone'
 
 const CATEGORIES = [
   'Acampamentos', 'Ação Social', 'Conferências', 'Congressos', 'Cultos',

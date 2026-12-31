@@ -1,9 +1,9 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { LandingNavbar } from '../components/LandingNavbar'
-import { Footer } from '../components/Footer'
+import { LandingNavbar } from '../../components/LandingNavbar'
+import { Footer } from '../../components/Footer'
 import { PrivacyContent } from './PrivacyContent'
-import { usePageMeta } from '../lib/seo'
+import { usePageMeta } from '../../lib/seo'
 
 export function PrivacyPolicy() {
   usePageMeta({

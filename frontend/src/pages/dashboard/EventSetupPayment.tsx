@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import { X } from 'lucide-react'
-import { EventWizardHeader } from '../components/EventWizardHeader'
-import { DashboardLayout } from '../components/DashboardLayout'
-import { WizardField, WizardCard, WizardInput, WizardSelect, wizardNavBtn, wizardPrimaryBtn, wizardSecondaryBtn } from '../components/WizardShared'
-import api from '../api/axios'
-import { computeCharge, formatBRL, type FeeConfig } from '../lib/money'
+import { EventWizardHeader } from '../../components/EventWizardHeader'
+import { DashboardLayout } from '../../components/DashboardLayout'
+import { WizardField, WizardCard, WizardInput, WizardSelect, wizardNavBtn, wizardPrimaryBtn, wizardSecondaryBtn } from '../../components/WizardShared'
+import api from '../../lib/api'
+import { computeCharge, formatBRL, type FeeConfig } from '../../lib/money'
 
 interface PaymentMethod {
   id: string

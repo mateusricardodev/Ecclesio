@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 import { useParams, useNavigate, Link } from 'react-router-dom'
 import { ArrowLeft, CheckCircle, FileDown, Mail } from 'lucide-react'
-import { DashboardLayout } from '../components/DashboardLayout'
-import { WizardCard, WizardField, WizardInput, WizardSelect, wizardPrimaryBtn } from '../components/WizardShared'
-import api from '../api/axios'
-import { downloadTicketPdf } from '../lib/ticketPdf'
+import { DashboardLayout } from '../../components/DashboardLayout'
+import { WizardCard, WizardField, WizardInput, WizardSelect, wizardPrimaryBtn } from '../../components/WizardShared'
+import api from '../../lib/api'
+import { downloadTicketPdf } from '../../lib/ticketPdf'
 
 interface Registration {
   id: string

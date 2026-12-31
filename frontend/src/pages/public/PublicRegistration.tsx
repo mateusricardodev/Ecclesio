@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
 import { useParams, Link, useNavigate } from 'react-router-dom'
-import api, { API_BASE_URL } from '../api/axios'
-import { usePageMeta } from '../lib/seo'
-import { formatBRL } from '../lib/money'
+import api, { API_BASE_URL } from '../../lib/api'
+import { usePageMeta } from '../../lib/seo'
+import { formatBRL } from '../../lib/money'
 
 interface PaymentMethod {
   id: string

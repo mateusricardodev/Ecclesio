@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import { Check } from 'lucide-react'
-import { EventWizardHeader } from '../components/EventWizardHeader'
-import { DashboardLayout } from '../components/DashboardLayout'
-import { WizardCard, Toggle, wizardNavBtn, wizardPrimaryBtn } from '../components/WizardShared'
-import api, { API_BASE_URL } from '../api/axios'
+import { EventWizardHeader } from '../../components/EventWizardHeader'
+import { DashboardLayout } from '../../components/DashboardLayout'
+import { WizardCard, Toggle, wizardNavBtn, wizardPrimaryBtn } from '../../components/WizardShared'
+import api, { API_BASE_URL } from '../../lib/api'
 
 const FIELD_GROUPS = [
   {

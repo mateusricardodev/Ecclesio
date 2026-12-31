@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Search, Users, Pencil, Calendar } from 'lucide-react'
-import { DashboardLayout } from '../components/DashboardLayout'
-import api from '../api/axios'
+import { DashboardLayout } from '../../components/DashboardLayout'
+import api from '../../lib/api'
 
 interface RegItem {
   id: string

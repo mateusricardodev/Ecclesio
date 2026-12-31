@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { Calendar, Users, Plus, ArrowUpRight } from 'lucide-react'
-import { useAuthStore } from '../store/auth.store'
-import { DashboardLayout } from '../components/DashboardLayout'
-import api from '../api/axios'
-import { PageHeader, Panel, PanelTitle, Stat, EmptyNote, StatusPill } from '../components/ui'
+import { useAuthStore } from '../../store/auth.store'
+import { DashboardLayout } from '../../components/DashboardLayout'
+import api from '../../lib/api'
+import { PageHeader, Panel, PanelTitle, Stat, EmptyNote, StatusPill } from '../../components/ui'
 
 interface EventItem {
   id: string

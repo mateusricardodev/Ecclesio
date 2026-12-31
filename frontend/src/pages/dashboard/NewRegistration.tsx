@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { useParams, useNavigate, Link } from 'react-router-dom'
 import { ArrowLeft, CheckCircle } from 'lucide-react'
-import { DashboardLayout } from '../components/DashboardLayout'
-import { WizardCard, WizardField, WizardInput, wizardPrimaryBtn, wizardSecondaryBtn } from '../components/WizardShared'
-import api from '../api/axios'
+import { DashboardLayout } from '../../components/DashboardLayout'
+import { WizardCard, WizardField, WizardInput, wizardPrimaryBtn, wizardSecondaryBtn } from '../../components/WizardShared'
+import api from '../../lib/api'
 
 export function NewRegistration() {
   const { id: eventId } = useParams<{ id: string }>()

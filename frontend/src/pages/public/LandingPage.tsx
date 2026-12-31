@@ -3,9 +3,9 @@ import { Link } from 'react-router-dom'
 import {
   ClipboardList, Users, QrCode, Wallet, Plus, Minus, ArrowUpRight,
 } from 'lucide-react'
-import { LandingNavbar } from '../components/LandingNavbar'
-import { Footer } from '../components/Footer'
-import { usePageMeta } from '../lib/seo'
+import { LandingNavbar } from '../../components/LandingNavbar'
+import { Footer } from '../../components/Footer'
+import { usePageMeta } from '../../lib/seo'
 
 const BENEFITS = [
   {

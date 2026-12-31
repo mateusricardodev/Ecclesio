@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useState } from 'react'
 import { CheckCircle2, Eye, EyeOff } from 'lucide-react'
-import { DashboardLayout } from '../components/DashboardLayout'
-import api from '../api/axios'
-import { useAuthStore } from '../store/auth.store'
-import { formatBRL } from '../lib/money'
+import { DashboardLayout } from '../../components/DashboardLayout'
+import api from '../../lib/api'
+import { useAuthStore } from '../../store/auth.store'
+import { formatBRL } from '../../lib/money'
 
 interface Me {
   id: string

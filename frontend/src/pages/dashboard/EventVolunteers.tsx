@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import { ArrowLeft, UserPlus, Trash2, AlertTriangle, ScanLine } from 'lucide-react'
-import { DashboardLayout } from '../components/DashboardLayout'
-import api from '../api/axios'
+import { DashboardLayout } from '../../components/DashboardLayout'
+import api from '../../lib/api'
 
 interface Volunteer {
   id: string

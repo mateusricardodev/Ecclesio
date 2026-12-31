@@ -1,4 +1,4 @@
-import api from '../api/axios'
+import api from '../lib/api'
 
 export const APP_VERSION = '0.1.0'
 
