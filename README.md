@@ -3,15 +3,17 @@
 > Event registration, payments and QR check-in for churches, ministries and communities.
 
 <p>
-  <a href="https://ecclesio.com.br/"><img src="frontend/public/logo-horizontal.png" alt="Ecclesio" height="42"></a>
+  <a href="https://ecclesio.com.br/"><img src="docs/assets/logo.png" alt="Ecclesio" height="64"></a>
 </p>
 
 <p>
-  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=20232A" alt="React 19"></a>
-  <a href="https://nestjs.com/"><img src="https://img.shields.io/badge/NestJS-11-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS 11"></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"></a>
-  <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-15%2B-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL 15+"></a>
-  <a href="https://www.prisma.io/"><img src="https://img.shields.io/badge/Prisma-7-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma 7"></a>
+  <a href="https://react.dev/"><img src="docs/assets/stack/react.png" alt="React 19" height="32"></a>
+  <a href="https://vite.dev/"><img src="docs/assets/stack/vite.png" alt="Vite 8" height="32"></a>
+  <a href="https://tailwindcss.com/"><img src="docs/assets/stack/tailwindcss.png" alt="Tailwind CSS 4" height="32"></a>
+  <a href="https://nestjs.com/"><img src="docs/assets/stack/nestjs.png" alt="NestJS 11" height="32"></a>
+  <a href="https://www.typescriptlang.org/"><img src="docs/assets/stack/typescript.png" alt="TypeScript" height="32"></a>
+  <a href="https://www.postgresql.org/"><img src="docs/assets/stack/postgresql.png" alt="PostgreSQL" height="32"></a>
+  <a href="https://www.prisma.io/"><img src="docs/assets/stack/prisma.png" alt="Prisma 7" height="32"></a>
 </p>
 
 ## Overview
